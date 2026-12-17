@@ -40,10 +40,10 @@
 | 2026-11-04 | `e2e/external-secrets.spec.ts` | 33 | 580e1b8ec83f | — | |
 | 2026-11-04 | `e2e/fluxcd-branch-switch.spec.ts` | 48 | f048ff614371 | — | |
 | 2026-11-04 | `e2e/fluxcd-data-states.spec.ts` | 38 | c9b6db9de1c6 | — | |
-| 2026-11-04 | `e2e/fluxcd-detail.spec.ts` | 217 | 54de201a267b | — | |
-| 2026-11-04 | `e2e/fluxcd-gitrepositories.spec.ts` | 107 | 0006db229874 | — | |
+| 2026-12-17 | `e2e/fluxcd-detail.spec.ts` | 7 | 9f44c9c74255 | 완료 | 유지 7줄(실 클러스터 fixture 의존) — [passes/2026-12-17-fluxcd-detail-gitrepositories-reconcile.md](passes/2026-12-17-fluxcd-detail-gitrepositories-reconcile.md) |
+| 2026-12-17 | `e2e/fluxcd-gitrepositories.spec.ts` | 5 | 2601aedec553 | 완료 | 유지 5줄(GitHub Actions 환경 변수 계약·fixture 의존·catch fallback) — [passes/2026-12-17-fluxcd-detail-gitrepositories-reconcile.md](passes/2026-12-17-fluxcd-detail-gitrepositories-reconcile.md) |
 | 2026-11-04 | `e2e/fluxcd-kustomizations.spec.ts` | 152 | 76a4d882b5da | — | |
-| 2026-11-04 | `e2e/fluxcd-reconcile.spec.ts` | 74 | 95bb2b701918 | — | |
+| 2026-12-17 | `e2e/fluxcd-reconcile.spec.ts` | 5 | 83daeb515273 | 완료 | 유지 5줄(관측 방식 정책·실 backend reconcile·fixture 의존) — [passes/2026-12-17-fluxcd-detail-gitrepositories-reconcile.md](passes/2026-12-17-fluxcd-detail-gitrepositories-reconcile.md) |
 | 2026-11-04 | `e2e/fluxcd-suspend-resume.spec.ts` | 117 | 2d1c3851093b | — | |
 | 2026-11-05 | `e2e/helpers/debug-setup.ts` | 3 | 294883beebca | 완료 | 재로드 사유 3줄 유지, 나머지 제거 — [passes/2026-11-05-eng-debug-specs.md](passes/2026-11-05-eng-debug-specs.md) |
 | 2026-11-04 | `e2e/namespace-favorites.spec.ts` | 174 | 80314f3647b5 | — | |
