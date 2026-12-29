@@ -17,7 +17,7 @@ spec:
       serviceAccountName: kubernetes-dashboard
       containers:
       - name: kubernetes-dashboard
-        image: ghcr.io/dlddu/kubernetes-dashboard:latest
+        image: ghcr.io/dlddu/kubernetes-dashboard:048e326ba50fee5b652e274b74415b07c3f5e0a7
         ports:
         - containerPort: 8080
           name: http
