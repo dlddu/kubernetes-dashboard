@@ -144,7 +144,7 @@ describe('ArgoTab Component', () => {
     it('should set aria-busy on loading skeleton', () => {
       // Arrange
       (global.fetch as any).mockImplementation(
-        () => new Promise(() => {}) // Never resolves
+        () => new Promise(() => {})
       );
 
       // Act
@@ -947,7 +947,7 @@ describe('ArgoTab Component', () => {
       (global.fetch as any)
         .mockResolvedValueOnce({ ok: true, json: async () => mockTemplates })
         .mockImplementationOnce(
-          () => new Promise(() => {}) // Never resolves
+          () => new Promise(() => {})
         );
 
       renderArgoTab();
@@ -1221,9 +1221,9 @@ describe('ArgoTab Component', () => {
     it('should show workflow-detail-page when a WorkflowCard is clicked', async () => {
       // Arrange: templates → mockTemplates, workflows → mockWorkflows, detail → mockWorkflows[0]
       (global.fetch as any)
-        .mockResolvedValueOnce({ ok: true, json: async () => mockTemplates })    // templates
-        .mockResolvedValueOnce({ ok: true, json: async () => mockWorkflows })    // workflows
-        .mockResolvedValueOnce({ ok: true, json: async () => mockWorkflows[0] }); // detail
+        .mockResolvedValueOnce({ ok: true, json: async () => mockTemplates })
+        .mockResolvedValueOnce({ ok: true, json: async () => mockWorkflows })
+        .mockResolvedValueOnce({ ok: true, json: async () => mockWorkflows[0] });
 
       renderArgoTab();
 

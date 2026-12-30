@@ -24,8 +24,8 @@ type BackendServer struct {
 
 // BackendConfig holds configuration for the test backend
 type BackendConfig struct {
-	Port       int    // Port to listen on (0 for random free port)
-	Kubeconfig string // Path to kubeconfig file
+	Port       int // Port to listen on (0 for random free port)
+	Kubeconfig string
 }
 
 // NewBackendServer creates a new backend server for testing

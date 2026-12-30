@@ -30,7 +30,7 @@ test.describe('Debug Page - Detail View', () => {
     await expect(responseContent).toBeVisible();
 
     const contentText = await responseContent.textContent();
-    expect(contentText).toMatch(/[\{\}\[\]]/); // JSON structure characters
+    expect(contentText).toMatch(/[\{\}\[\]]/);
 
     const jsonStrings = responseContent.locator('.json-string')
       .or(responseContent.locator('[class*="string"]'));

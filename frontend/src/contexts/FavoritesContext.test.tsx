@@ -182,9 +182,9 @@ describe('FavoritesContext', () => {
 
       // Act
       act(() => {
-        result.current.toggleFavorite('default');   // add
-        result.current.toggleFavorite('kube-system'); // add
-        result.current.toggleFavorite('default');   // remove
+        result.current.toggleFavorite('default');
+        result.current.toggleFavorite('kube-system');
+        result.current.toggleFavorite('default');
       });
 
       // Assert

@@ -50,7 +50,7 @@ test.describe('Pods Page - Basic Rendering', () => {
 
     // Assert: Header should display count of pods
     const headerText = await allPodsHeader.innerText();
-    expect(headerText).toMatch(/\d+/); // Contains at least one digit for count
+    expect(headerText).toMatch(/\d+/);
   });
 
   test('should display pod cards for all unhealthy pods', async ({ page }) => {
@@ -297,7 +297,7 @@ test.describe('Pods Page - PodCard Information Display', () => {
 
     // Assert: Restart count should contain a number
     const restartText = await restartCount.innerText();
-    expect(restartText).toMatch(/\d+/); // Contains at least one digit
+    expect(restartText).toMatch(/\d+/);
   });
 
   test('should display node name in each PodCard', async ({ page }) => {
@@ -339,7 +339,7 @@ test.describe('Pods Page - PodCard Information Display', () => {
 
     // Assert: Age should contain time unit (s, m, h, d)
     const ageText = await podAge.innerText();
-    expect(ageText).toMatch(/\d+[smhd]/); // Number followed by time unit
+    expect(ageText).toMatch(/\d+[smhd]/);
   });
 
   test('should display all required information together in PodCard', async ({ page }) => {

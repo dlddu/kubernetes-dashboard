@@ -26,7 +26,7 @@ test.describe('ConfigMaps Tab - Accordion Expand/Collapse', () => {
     // Assert: Should display all keys from test-config
     const keyItems = keyListExpanded.locator('[data-testid^="configmap-key-value-"]');
     const keyCount = await keyItems.count();
-    expect(keyCount).toBe(2); // app.properties, nginx.conf
+    expect(keyCount).toBe(2);
 
     // Assert: All expected keys should be present
     await expect(keyListExpanded.getByText('app.properties')).toBeVisible();
@@ -81,7 +81,7 @@ test.describe('ConfigMaps Tab - Multi-Accordion Behavior', () => {
     // Assert: Only one accordion should be expanded at a time
     const expandedKeyLists = page.getByTestId('configmap-key-list').locator('visible=true');
     const expandedCount = await expandedKeyLists.count();
-    expect(expandedCount).toBe(1); // Only app-settings should be expanded
+    expect(expandedCount).toBe(1);
   });
 });
 

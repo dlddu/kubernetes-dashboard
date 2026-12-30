@@ -107,7 +107,7 @@ describe('WorkloadsTab Component', () => {
 
     it('should display loading state while fetching', () => {
       // Arrange
-      (global.fetch as any).mockImplementationOnce(() => new Promise(() => {})); // Never resolves
+      (global.fetch as any).mockImplementationOnce(() => new Promise(() => {}));
 
       // Act
       render(<WorkloadsTab />);

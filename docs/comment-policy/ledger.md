@@ -262,50 +262,31 @@
 
 | 판정일 | 범위 | 현재 줄 수 | 지문 | 판정 | 결과 |
 |---|---|---|---|---|---|
-| 2026-11-04 | `e2e/bottom-tab-bar.spec.ts` | 6 | af72774bc096 | — | |
-| 2026-11-04 | `e2e/configmaps-accordion.spec.ts` | 2 | 52ae44d17510 | — | |
-| 2026-11-04 | `e2e/configmaps-tab.spec.ts` | 1 | 7b403c2778ab | — | |
-| 2026-11-04 | `e2e/eng/debug-detail-view.spec.ts` | 1 | ec796b9e85b3 | — | |
-| 2026-11-04 | `e2e/namespace-favorites.spec.ts` | 1 | f7db4bd42878 | — | |
-| 2026-11-04 | `e2e/namespace-filter.spec.ts` | 2 | 4c2b4ed50f9b | — | |
-| 2026-11-04 | `e2e/node-quick-view.spec.ts` | 1 | 6dc271b6ba4c | — | |
-| 2026-11-04 | `e2e/nodes-data-states.spec.ts` | 1 | e03181b6d434 | — | |
-| 2026-11-04 | `e2e/nodes-status-usage.spec.ts` | 3 | dd7ea18ab4b6 | — | |
-| 2026-11-04 | `e2e/nodes-tab.spec.ts` | 1 | cbeb36041731 | — | |
-| 2026-11-04 | `e2e/pod-logs.spec.ts` | 1 | 3fd919498a06 | — | |
-| 2026-11-04 | `e2e/pods.spec.ts` | 4 | b0d449474dcf | — | |
-| 2026-11-04 | `e2e/secrets-reveal.spec.ts` | 5 | dcbd189f33fb | — | |
-| 2026-11-04 | `e2e/secrets-tab.spec.ts` | 1 | 6d0f7e070917 | — | |
-| 2026-11-04 | `frontend/src/api/debugFetch.test.ts` | 1 | ffede8426d1a | — | |
-| 2026-11-04 | `frontend/src/components/ArgoTab.test.tsx` | 7 | 9df9b2a53ee3 | — | |
-| 2026-11-04 | `frontend/src/components/DebugDetailView.test.tsx` | 4 | bbde6fa595f2 | — | |
-| 2026-11-04 | `frontend/src/components/DeploymentCard.tsx` | 3 | 2a660386a115 | — | |
-| 2026-11-04 | `frontend/src/components/FluxCDTab.test.tsx` | 2 | 3ab11c27defe | — | |
-| 2026-11-04 | `frontend/src/components/KustomizationDetailPage.tsx` | 2 | 74a5b8292a08 | — | |
-| 2026-11-04 | `frontend/src/components/NodeCard.test.tsx` | 1 | 9564ddbff7d4 | — | |
-| 2026-11-04 | `frontend/src/components/NodeQuickView.test.tsx` | 1 | ad84e96025a8 | — | |
-| 2026-11-04 | `frontend/src/components/PodLogPanel.test.tsx` | 1 | 41b723c2efab | — | |
-| 2026-11-04 | `frontend/src/components/PodsTab.test.tsx` | 1 | d0b45c8ccf3f | — | |
-| 2026-11-04 | `frontend/src/components/PollingIndicator.test.tsx` | 7 | e4b082eb5dff | — | |
-| 2026-11-04 | `frontend/src/components/StepIO.test.tsx` | 2 | 94caf43b6ffa | — | |
-| 2026-11-04 | `frontend/src/components/UnhealthyPodPreview.test.tsx` | 1 | d2f41b7cd033 | — | |
-| 2026-11-04 | `frontend/src/components/UsageBar.tsx` | 3 | 008bb6841e1a | — | |
-| 2026-11-04 | `frontend/src/components/WorkloadsTab.test.tsx` | 1 | d6346d45942f | — | |
-| 2026-11-04 | `frontend/src/contexts/DebugContext.tsx` | 1 | 2c08def8b2b9 | — | |
-| 2026-11-04 | `frontend/src/contexts/FavoritesContext.test.tsx` | 3 | 274ce7ac3625 | — | |
-| 2026-11-04 | `handlers/argo_client_test.go` | 3 | 3fb6ad5b8695 | — | |
-| 2026-11-04 | `handlers/argo_workflow_detail_handler_test.go` | 1 | d07a6d18e73a | — | |
-| 2026-11-04 | `handlers/fluxcd_client_test.go` | 3 | 20de23037a6d | — | |
-| 2026-11-04 | `handlers/overview_test.go` | 3 | 1a539181f60c | — | |
-| 2026-11-04 | `handlers/pod_debug_test.go` | 1 | 595fa729b80c | — | |
-| 2026-11-04 | `handlers/pod_exec.go` | 1 | 9c5165a05f21 | — | |
-| 2026-11-04 | `handlers/pods_test.go` | 3 | 7bf3610f1210 | — | |
-| 2026-11-04 | `playwright.config.ts` | 1 | 2bb2da5e7a63 | — | |
-| 2026-11-04 | `scripts/kind-cluster.sh` | 1 | 4384b0c8ec47 | — | |
-| 2026-11-04 | `test/backend_helper.go` | 2 | b85a2e8bbc80 | — | |
-| 2026-11-04 | `test/backend_helper_test.go` | 1 | d6a489af9508 | — | |
+| 2026-12-30 | `e2e/bottom-tab-bar.spec.ts` | 2 | befea79f208a | 완료 | 유지 2줄(iPhone SE 뷰포트 규격·iOS 최소 터치 타깃) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `e2e/namespace-favorites.spec.ts` | 1 | f7db4bd42878 | 완료 | 유지 1줄(iPhone SE 뷰포트 규격) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `e2e/namespace-filter.spec.ts` | 1 | cb61f7222f2f | 완료 | 유지 1줄(iPhone SE 뷰포트 규격) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `e2e/nodes-data-states.spec.ts` | 1 | e03181b6d434 | 완료 | 유지 1줄(iOS 최소 터치 타깃) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `e2e/nodes-tab.spec.ts` | 1 | cbeb36041731 | 완료 | 유지 1줄(Kubernetes 리소스 이름 규칙) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `e2e/pods.spec.ts` | 1 | 1060b9326d97 | 완료 | 유지 1줄(Kubernetes 리소스 이름 규칙) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `frontend/src/api/debugFetch.test.ts` | 1 | ffede8426d1a | 완료 | 유지 1줄(응답 본문 문자열 "null"의 크기 4) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `frontend/src/components/ArgoTab.test.tsx` | 2 | 74e79bddc99c | 완료 | 유지 2줄(mockResolvedValueOnce 순서가 정하는 요청 종류) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `frontend/src/components/FluxCDTab.test.tsx` | 2 | 3ab11c27defe | 완료 | 유지 2줄(fixture의 infra가 Ready·Suspended 카드로 갈리는 기준) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `frontend/src/components/KustomizationDetailPage.tsx` | 2 | 74a5b8292a08 | 완료 | 유지 2줄(재조정·토글 뒤 재조회) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `frontend/src/components/NodeCard.test.tsx` | 1 | 9564ddbff7d4 | 완료 | 유지 1줄(실 데이터에 없는 경계값) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `frontend/src/components/NodeQuickView.test.tsx` | 1 | ad84e96025a8 | 완료 | 유지 1줄(진행 막대가 CPU·메모리 두 개) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `frontend/src/components/PodsTab.test.tsx` | 1 | d0b45c8ccf3f | 완료 | 유지 1줄(재시작 횟수 식별) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `frontend/src/components/UnhealthyPodPreview.test.tsx` | 1 | d2f41b7cd033 | 완료 | 유지 1줄(상위 3개만 보여야 하는 경계) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `frontend/src/contexts/DebugContext.tsx` | 1 | 2c08def8b2b9 | 완료 | 유지 1줄(localStorage 용량 초과만 삼킨다) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `handlers/argo_client_test.go` | 3 | 3fb6ad5b8695 | 완료 | 유지 3줄(동시 시작 장치·results 원소 타입) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `handlers/argo_workflow_detail_handler_test.go` | 1 | d07a6d18e73a | 완료 | 유지 1줄(미시작 워크플로의 빈 노드 목록) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `handlers/fluxcd_client_test.go` | 3 | 20de23037a6d | 완료 | 유지 3줄(동시 시작 장치·results 원소 타입) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `handlers/overview_test.go` | 3 | 1a539181f60c | 완료 | 유지 3줄(fixture 기대값 계산·상한 클램프) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `handlers/pod_debug_test.go` | 1 | 595fa729b80c | 완료 | 유지 1줄(accessor를 버리는 이유) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `handlers/pod_exec.go` | 1 | 9c5165a05f21 | 완료 | 유지 1줄(개발 프록시용 CORS 허용) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `handlers/pods_test.go` | 3 | 7bf3610f1210 | 완료 | 유지 3줄(파이프 동기화 프로토콜) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `playwright.config.ts` | 1 | 2bb2da5e7a63 | 완료 | 유지 1줄(E2E 비병렬 실행) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
+| 2026-12-30 | `test/backend_helper.go` | 1 | 394513a697de | 완료 | 유지 1줄(Port 0은 임의의 빈 포트) — [passes/2026-12-30-eol-comment-slice.md](passes/2026-12-30-eol-comment-slice.md) |
 | 2026-11-04 | `test/fixtures/apply-all.sh` | 1 | 45ab2627c95a | — | |
-| 2026-11-04 | `test/scaffolding_test.sh` | 1 | cb0b77cc98fc | — | |
 
 ## Python docstring (D)
 

@@ -323,7 +323,7 @@ describe('PodLogPanel', () => {
       // Arrange
       const pod = makePod();
       vi.mocked(fetchPodLogs).mockImplementation(
-        () => new Promise(() => {}) // never resolves
+        () => new Promise(() => {})
       );
 
       // Act

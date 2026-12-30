@@ -23,11 +23,11 @@ export function DeploymentCard({
   // Determine status color based on ready replicas
   const getStatusClass = (): string => {
     if (readyReplicas === 0 && replicas > 0) {
-      return 'text-red-600'; // Critical - no replicas ready
+      return 'text-red-600';
     } else if (readyReplicas < replicas) {
-      return 'text-yellow-600'; // Warning - partial readiness
+      return 'text-yellow-600';
     } else {
-      return 'text-green-600'; // Success - all ready
+      return 'text-green-600';
     }
   };
 
