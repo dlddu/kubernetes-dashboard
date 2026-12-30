@@ -81,7 +81,7 @@ describe('PollingIndicator', () => {
     it('should show "N seconds ago" when last updated over 5 seconds ago', () => {
       // Arrange
       const onRefresh = vi.fn();
-      const lastUpdate = new Date(Date.now() - 15000); // 15 seconds ago
+      const lastUpdate = new Date(Date.now() - 15000);
 
       // Act
       render(<PollingIndicator onRefresh={onRefresh} lastUpdate={lastUpdate} />);
@@ -94,7 +94,7 @@ describe('PollingIndicator', () => {
     it('should show "N minutes ago" when last updated over 60 seconds ago', () => {
       // Arrange
       const onRefresh = vi.fn();
-      const lastUpdate = new Date(Date.now() - 120000); // 2 minutes ago
+      const lastUpdate = new Date(Date.now() - 120000);
 
       // Act
       render(<PollingIndicator onRefresh={onRefresh} lastUpdate={lastUpdate} />);
@@ -107,7 +107,7 @@ describe('PollingIndicator', () => {
     it('should update time display automatically every second', async () => {
       // Arrange
       const onRefresh = vi.fn();
-      const lastUpdate = new Date(Date.now() - 5000); // 5 seconds ago
+      const lastUpdate = new Date(Date.now() - 5000);
 
       // Act
       render(<PollingIndicator onRefresh={onRefresh} lastUpdate={lastUpdate} />);
@@ -141,7 +141,7 @@ describe('PollingIndicator', () => {
     it('should display seconds ago for times between 5-59 seconds', () => {
       // Arrange
       const onRefresh = vi.fn();
-      const lastUpdate = new Date(Date.now() - 6000); // 6 seconds ago
+      const lastUpdate = new Date(Date.now() - 6000);
 
       // Act
       render(<PollingIndicator onRefresh={onRefresh} lastUpdate={lastUpdate} />);
@@ -154,7 +154,7 @@ describe('PollingIndicator', () => {
     it('should use singular form for 1 minute ago', () => {
       // Arrange
       const onRefresh = vi.fn();
-      const lastUpdate = new Date(Date.now() - 60000); // 1 minute ago
+      const lastUpdate = new Date(Date.now() - 60000);
 
       // Act
       render(<PollingIndicator onRefresh={onRefresh} lastUpdate={lastUpdate} />);
@@ -423,7 +423,7 @@ describe('PollingIndicator', () => {
     it('should show full timestamp on hover via title attribute', () => {
       // Arrange
       const onRefresh = vi.fn();
-      const lastUpdate = new Date(2024, 0, 15, 14, 30, 45); // Jan 15, 2024 14:30:45
+      const lastUpdate = new Date(2024, 0, 15, 14, 30, 45);
 
       // Act
       render(<PollingIndicator onRefresh={onRefresh} lastUpdate={lastUpdate} />);
@@ -440,7 +440,7 @@ describe('PollingIndicator', () => {
     it('should handle very old timestamps', () => {
       // Arrange
       const onRefresh = vi.fn();
-      const lastUpdate = new Date(Date.now() - 3600000); // 1 hour ago
+      const lastUpdate = new Date(Date.now() - 3600000);
 
       // Act
       render(<PollingIndicator onRefresh={onRefresh} lastUpdate={lastUpdate} />);

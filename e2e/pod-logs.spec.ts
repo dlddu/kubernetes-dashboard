@@ -167,7 +167,7 @@ test.describe('PodCard UI - container count display', () => {
     await expect(podContainers).toBeVisible();
 
     const containersText = await podContainers.innerText();
-    expect(containersText).toMatch(/\d+/); // Contains at least one digit
+    expect(containersText).toMatch(/\d+/);
   });
 
   test('should display container count of 1 or more for every pod card', async ({ page }) => {

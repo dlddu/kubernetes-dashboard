@@ -188,7 +188,7 @@ test.describe('BottomTabBar - Mobile Layout', () => {
     // Assert: Tab bar should be at bottom of screen
     const tabBarBox = await bottomTabBar.boundingBox();
     expect(tabBarBox).toBeTruthy();
-    expect(tabBarBox!.y + tabBarBox!.height).toBeGreaterThan(600); // Near bottom of viewport
+    expect(tabBarBox!.y + tabBarBox!.height).toBeGreaterThan(600);
 
     // Assert: Tab bar should span full width
     expect(tabBarBox!.width).toBe(375);
@@ -204,7 +204,7 @@ test.describe('BottomTabBar - Mobile Layout', () => {
     const overviewBox = await overviewTab.boundingBox();
     const secretsBox = await secretsTab.boundingBox();
 
-    expect(overviewBox!.width).toBeGreaterThan(50); // Each tab has adequate width
+    expect(overviewBox!.width).toBeGreaterThan(50);
     expect(secretsBox!.width).toBeGreaterThan(50);
   });
 
@@ -305,8 +305,8 @@ test.describe('BottomTabBar - Mobile Layout', () => {
     const bottomTabBar = page.getByTestId('bottom-tab-bar');
     const tabBarBox = await bottomTabBar.boundingBox();
 
-    expect(tabBarBox!.x).toBe(0); // Starts at left edge
-    expect(tabBarBox!.width).toBeLessThanOrEqual(375); // Doesn't exceed viewport
+    expect(tabBarBox!.x).toBe(0);
+    expect(tabBarBox!.width).toBeLessThanOrEqual(375);
   });
 });
 

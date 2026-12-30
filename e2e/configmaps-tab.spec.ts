@@ -31,7 +31,7 @@ test.describe('ConfigMaps Tab - Basic Rendering', () => {
     // Assert: Should display configmap accordions
     const configMapAccordions = page.locator('[data-testid^="configmap-accordion-"]');
     const accordionCount = await configMapAccordions.count();
-    expect(accordionCount).toBeGreaterThanOrEqual(2); // test-config and app-settings
+    expect(accordionCount).toBeGreaterThanOrEqual(2);
 
     // Assert: test-config accordion should be present
     const testConfigAccordion = page.getByTestId('configmap-accordion-test-config');

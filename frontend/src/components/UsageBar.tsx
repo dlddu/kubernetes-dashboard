@@ -7,11 +7,11 @@ export function UsageBar({ percentage, label }: UsageBarProps) {
   // Determine color based on percentage
   const getColorClass = () => {
     if (percentage >= 80) {
-      return 'bg-red-500'; // High usage - red/danger
+      return 'bg-red-500';
     } else if (percentage >= 60) {
-      return 'bg-yellow-500'; // Medium usage - yellow/warning
+      return 'bg-yellow-500';
     } else {
-      return 'bg-green-500'; // Low usage - green/success
+      return 'bg-green-500';
     }
   };
 

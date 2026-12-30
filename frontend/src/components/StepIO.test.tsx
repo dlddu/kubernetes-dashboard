@@ -481,7 +481,7 @@ describe('StepIO Component', () => {
 
       // Assert: first step shows inputs panel, second step does not
       const inputPanels = screen.getAllByTestId('workflow-detail-step-inputs-panel');
-      expect(inputPanels).toHaveLength(1); // only step-1 is open
+      expect(inputPanels).toHaveLength(1);
     });
 
     it('should open both steps independently', () => {
@@ -532,7 +532,7 @@ describe('StepIO Component', () => {
       const toggles = screen.getAllByTestId('workflow-detail-step-io-toggle');
       fireEvent.click(toggles[0]);
       fireEvent.click(toggles[1]);
-      fireEvent.click(toggles[0]); // close step-1
+      fireEvent.click(toggles[0]);
 
       // Assert: only step-2 still has an open panel
       const inputPanels = screen.getAllByTestId('workflow-detail-step-inputs-panel');

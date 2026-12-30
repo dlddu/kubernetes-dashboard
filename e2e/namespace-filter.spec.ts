@@ -447,7 +447,7 @@ test.describe('Namespace Context Integration - Edge Cases', () => {
     // Assert: Should have at least one namespace option
     const options = page.getByRole('option');
     const optionCount = await options.count();
-    expect(optionCount).toBeGreaterThan(1); // "All Namespaces" + at least one real namespace
+    expect(optionCount).toBeGreaterThan(1);
   });
 
   test('should allow selecting a namespace and switching back to all', async ({ page }) => {

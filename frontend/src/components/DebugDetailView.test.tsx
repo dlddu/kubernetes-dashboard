@@ -13,7 +13,7 @@ describe('DebugDetailView', () => {
     url: '/api/pods',
     params: { namespace: 'default' },
     status: 200,
-    timestamp: 1704067200000, // 2024-01-01 00:00:00 UTC
+    timestamp: 1704067200000,
     duration: 125.5,
     responseBody: {
       items: [
@@ -331,7 +331,7 @@ describe('DebugDetailView', () => {
 
       // Assert
       const responseContent = screen.getByTestId('response-content');
-      expect(responseContent.innerHTML).toMatch(/\n/); // Should have newlines for formatting
+      expect(responseContent.innerHTML).toMatch(/\n/);
     });
 
     it('should display nested JSON objects', () => {
@@ -601,7 +601,7 @@ describe('DebugDetailView', () => {
       await waitFor(() => {
         expect(screen.getByText('Duration')).toBeInTheDocument();
       });
-      expect(screen.getByTestId('request-duration')).toHaveTextContent(/126/i); // Rounded from 125.5
+      expect(screen.getByTestId('request-duration')).toHaveTextContent(/126/i);
     });
 
     it('should display response size', async () => {
@@ -1231,7 +1231,7 @@ describe('DebugDetailView', () => {
       ];
 
       tabs.forEach(tab => {
-        expect(tab.className).toMatch(/px-|py-/); // Should have padding
+        expect(tab.className).toMatch(/px-|py-/);
       });
     });
 

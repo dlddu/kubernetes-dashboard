@@ -35,7 +35,7 @@ test.describe('Secrets Tab - Basic Rendering', () => {
     // Assert: Should display secret accordions
     const secretAccordions = page.locator('[data-testid^="secret-accordion-"]');
     const accordionCount = await secretAccordions.count();
-    expect(accordionCount).toBeGreaterThanOrEqual(2); // test-secret and tls-secret
+    expect(accordionCount).toBeGreaterThanOrEqual(2);
 
     // Assert: test-secret accordion should be present
     const testSecretAccordion = page.getByTestId('secret-accordion-test-secret');

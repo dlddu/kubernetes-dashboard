@@ -245,7 +245,7 @@ test.describe('NodeQuickView Component', () => {
     const statusPriority = (status: string) => {
       if (status === 'NotReady') return 0;
       if (status === 'Ready,SchedulingDisabled') return 1;
-      return 2; // Ready
+      return 2;
     };
 
     let previousPriority = -1;

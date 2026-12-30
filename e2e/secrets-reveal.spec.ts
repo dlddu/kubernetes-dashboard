@@ -28,7 +28,7 @@ test.describe('Secrets Tab - Accordion Expand/Collapse', () => {
     // Assert: Should display all keys from test-secret
     const keyItems = keyListExpanded.locator('[data-testid^="secret-key-value-"]');
     const keyCount = await keyItems.count();
-    expect(keyCount).toBe(4); // username, password, api-key, config.yaml
+    expect(keyCount).toBe(4);
 
     // Assert: All expected keys should be present
     const usernameKey = keyListExpanded.getByText('username');
@@ -69,7 +69,7 @@ test.describe('Secrets Tab - Reveal/Hide Values', () => {
     const maskedValue = usernameKeyValue.getByTestId('secret-value-masked');
     await expect(maskedValue).toBeVisible();
     const maskedText = await maskedValue.innerText();
-    expect(maskedText).toMatch(/[•]+/); // Should contain asterisks or similar masking
+    expect(maskedText).toMatch(/[•]+/);
 
     // Act: Click Reveal button
     const revealButton = usernameKeyValue.getByTestId('reveal-button');
@@ -83,7 +83,7 @@ test.describe('Secrets Tab - Reveal/Hide Values', () => {
 
     // Assert: Value should not be masked anymore
     const revealedText = await revealedValue.innerText();
-    expect(revealedText).not.toMatch(/[•]+/); // Should not contain masking
+    expect(revealedText).not.toMatch(/[•]+/);
     expect(revealedText.length).toBeGreaterThan(0);
 
     // Assert: Masked value should no longer be visible
@@ -122,7 +122,7 @@ test.describe('Secrets Tab - Reveal/Hide Values', () => {
     const maskedValue = usernameKeyValue.getByTestId('secret-value-masked');
     await expect(maskedValue).toBeVisible();
     const maskedText = await maskedValue.innerText();
-    expect(maskedText).toMatch(/[•]+/); // Should contain masking characters
+    expect(maskedText).toMatch(/[•]+/);
 
     // Assert: Revealed value should no longer be visible
     await expect(revealedValue).not.toBeVisible();
@@ -171,7 +171,7 @@ test.describe('Secrets Tab - Multi-Accordion Behavior', () => {
     // Assert: Only one accordion should be expanded at a time
     const expandedKeyLists = page.getByTestId('secret-key-list').locator('visible=true');
     const expandedCount = await expandedKeyLists.count();
-    expect(expandedCount).toBe(1); // Only tls-secret should be expanded
+    expect(expandedCount).toBe(1);
   });
 });
 

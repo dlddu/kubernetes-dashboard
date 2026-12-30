@@ -89,8 +89,8 @@ test.describe('Nodes Tab - NodeCard Components', () => {
 
     // Assert: Pod count should contain a number
     const podCountText = await podCount.innerText();
-    expect(podCountText).toMatch(/\d+/); // Contains at least one digit
-    expect(podCountText.toLowerCase()).toMatch(/pod/i); // Contains "pod" text
+    expect(podCountText).toMatch(/\d+/);
+    expect(podCountText.toLowerCase()).toMatch(/pod/i);
   });
 });
 
@@ -311,7 +311,7 @@ test.describe('Nodes Tab - Ready Node Status', () => {
 
     const podCountText = await podCount.innerText();
     const podNumber = parseInt(podCountText.match(/\d+/)?.[0] || '0');
-    expect(podNumber).toBeGreaterThanOrEqual(0); // Can be 0 or more
+    expect(podNumber).toBeGreaterThanOrEqual(0);
   });
 });
 

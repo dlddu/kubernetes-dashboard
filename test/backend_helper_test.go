@@ -16,7 +16,7 @@ func TestBackendServer_StartStop(t *testing.T) {
 
 	// Arrange
 	config := BackendConfig{
-		Port:       0, // Use random free port
+		Port:       0,
 		Kubeconfig: kubeconfig,
 	}
 
